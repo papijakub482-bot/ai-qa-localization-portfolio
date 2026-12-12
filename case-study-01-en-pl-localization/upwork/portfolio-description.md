@@ -1,6 +1,6 @@
 # Upwork Portfolio Entry — Draft
 
-**Status:** `DRAFT — READY FOR USER REVIEW`  
+**Status:** `VERIFIED — PORTFOLIO CASE STUDY`  
 **Label:** `Personal Demonstration Project — Human-in-the-Loop`
 
 ---
@@ -31,5 +31,5 @@ A structured English-to-Polish (`EN–PL`) UI localization and quality assurance
 * **Independent Verification Retest (Set B):** `3.0 / 4.0` (75%) — `PASSED` (`2/2` technical variables intact, `4/4` glossary terms consistent; minor residual style/spelling notes transparently documented in repository).
 
 ### Repository & Artifacts
-* **GitHub Portfolio Repository:** `<YOUR_GITHUB_REPO_URL>` *(replace with actual GitHub repository URL after publishing)*
+* **GitHub Portfolio Repository:** https://github.com/papijakub482-bot/ai-qa-localization-portfolio/tree/main/case-study-01-en-pl-localization
 * **Included Files:** `README.md`, `data/localization.csv`, `docs/glossary.md`, `docs/qa-checklist.md`, `docs/qa-results.md`, `docs/methodology.md`, `docs/ai-transparency.md`
