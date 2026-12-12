@@ -1,6 +1,6 @@
 # EN–PL Software & AI Interface Localization — Linguistic & Functional QA
 
-**Status:** `DRAFT — READY FOR USER REVIEW`  
+**Status:** `VERIFIED — PORTFOLIO CASE STUDY`  
 **Project Classification:** `Personal Demonstration Project — Human-in-the-Loop`  
 **Program Evaluation Status:** `PORTFOLIO READY` (Baseline: `2.0/4` | Independent Retest: `3.0/4 — PASSED`)
 
